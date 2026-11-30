@@ -7,10 +7,4 @@ export abstract class MenuItemDto {
 
     @Expose()
     name!: string;
-
-    @Expose()
-    imageUrl?: string;
-
-    @Expose()
-    description?: string;
 }
