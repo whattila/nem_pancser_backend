@@ -25,6 +25,11 @@ export class DishController {
     return await this.dishService.getSaladExtras();
   }
 
+  @Get('pizzaProperties')
+  async getPizzaProperties() {
+    return await this.dishService.getPizzaProperties();
+  }
+
   @Get(':id')
   async getDishById(@Param('id') id: string) {
     return await this.dishService.getDishById(id);

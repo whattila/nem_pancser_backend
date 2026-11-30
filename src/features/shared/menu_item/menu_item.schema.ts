@@ -3,6 +3,7 @@ import { Schema as MongooseSchema, Types } from "mongoose";
 import { DishCategory } from "../../dish/model/schema/dish_category.schema";
 import { DishAccessoryType } from "src/features/dish/model/enum/dish_accessory_type";
 import { Allergen } from "src/features/dish/model/schema/allergen.schema";
+import { PizzaPropertyType } from "src/features/dish/model/enum/pizza_property_type";
 
 @Schema({
     collection: "menu_items",
@@ -25,8 +26,11 @@ export class MenuItem {
     })
     dishAccessoryType?: DishAccessoryType;
 
-    @Prop() // TODO: use enum
-    pizzaPropertyType?: string;
+    @Prop({
+        type: String,
+        enum: PizzaPropertyType
+    })
+    pizzaPropertyType?: PizzaPropertyType;
 
     @Prop()
     imageUrl?: string;

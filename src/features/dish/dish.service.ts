@@ -10,6 +10,7 @@ import { DishDto } from './model/dto/dish.dto';
 import { DishAccessoryDto } from './model/dto/dish_accessory.dto';
 import { DishAccessoryType } from './model/enum/dish_accessory_type';
 import { Allergen } from './model/schema/allergen.schema';
+import { PizzaPropertyDto } from './model/dto/pizza_property.dto';
 
 @Injectable()
 export class DishService {
@@ -72,5 +73,13 @@ export class DishService {
       .select('name price dishAccessoryType')
       .lean();
     return plainToInstance(DishAccessoryDto, saladExtras, { excludeExtraneousValues: true });
+  }
+
+  async getPizzaProperties(): Promise<PizzaPropertyDto[]> {
+    const pizzaProperties = await this.menuItemModel
+      .find({ pizzaPropertyType: { $ne : null } })
+      .select('name price pizzaPropertyType')
+      .lean();
+    return plainToInstance(PizzaPropertyDto, pizzaProperties, { excludeExtraneousValues: true });
   }
 }
