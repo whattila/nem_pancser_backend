@@ -1,0 +1,245 @@
+[
+    {
+        "name": "26 cm",
+        "pizzaPropertyType": "size",
+        "price": 3795
+    },
+    {
+        "name": "32 cm",
+        "pizzaPropertyType": "size",
+        "price": 4195
+    },
+    {
+        "name": "45 cm",
+        "pizzaPropertyType": "size",
+        "price": 7495
+    },
+    {
+        "name": "Paradicsomszósz",
+        "pizzaPropertyType": "sauce"
+    },
+    {
+        "name": "Fokhagymás-tejfölös alap",
+        "pizzaPropertyType": "sauce"
+    },
+    {
+        "name": "Sonka",
+        "pizzaPropertyType": "topping"
+    },
+    {
+        "name": "Szalámi",
+        "pizzaPropertyType": "topping"
+    },
+    {
+        "name": "Szalonna",
+        "pizzaPropertyType": "topping"
+    },
+    {
+        "name": "Hagyma",
+        "pizzaPropertyType": "topping"
+    },
+    {
+        "name": "Borsó",
+        "pizzaPropertyType": "topping"
+    },
+    {
+        "name": "Gomba",
+        "pizzaPropertyType": "topping"
+    },
+    {
+        "name": "Pepperoni paprika csípős",
+        "pizzaPropertyType": "topping"
+    },
+    {
+        "name": "Édes paprika",
+        "pizzaPropertyType": "topping"
+    },
+    {
+        "name": "Chili bab",
+        "pizzaPropertyType": "topping"
+    },
+    {
+        "name": "Brokkoli",
+        "pizzaPropertyType": "topping"
+    },
+    {
+        "name": "Parmezán",
+        "pizzaPropertyType": "topping",
+        "price": 290
+    },
+    {
+        "name": "Cheddar sajt",
+        "pizzaPropertyType": "topping",
+        "price": 300
+    },
+    {
+        "name": "Dupla mozzarella sajt",
+        "pizzaPropertyType": "topping",
+        "price": 300
+    },
+    {
+        "name": "Sonka dupla",
+        "pizzaPropertyType": "topping",
+        "price": 270
+    },
+    {
+        "name": "Szalámi dupla",
+        "pizzaPropertyType": "topping",
+        "price": 270
+    },
+    {
+        "name": "Szalonna dupla",
+        "pizzaPropertyType": "topping",
+        "price": 270
+    },
+    {
+        "name": "Ananász dupla",
+        "pizzaPropertyType": "topping",
+        "price": 200
+    },
+    {
+        "name": "Hagyma dupla",
+        "pizzaPropertyType": "topping",
+        "price": 200
+    },
+    {
+        "name": "Kukorica dupla",
+        "pizzaPropertyType": "topping",
+        "price": 200
+    },
+    {
+        "name": "Borsó dupla",
+        "pizzaPropertyType": "topping",
+        "price": 200
+    },
+    {
+        "name": "Gomba dupla",
+        "pizzaPropertyType": "topping",
+        "price": 200
+    },
+    {
+        "name": "Pepperoni paprika dupla",
+        "pizzaPropertyType": "topping",
+        "price": 200
+    },
+    {
+        "name": "Édes paprika dupla",
+        "pizzaPropertyType": "topping",
+        "price": 200
+    },
+    {
+        "name": "Chili bab dupla",
+        "pizzaPropertyType": "topping",
+        "price": 200
+    },
+    {
+        "name": "Brokkoli dupla",
+        "pizzaPropertyType": "topping",
+        "price": 200
+    },
+    {
+        "name": "Oliva bogyó dupla",
+        "pizzaPropertyType": "topping",
+        "price": 200
+    },
+    {
+        "name": "Tenger gyümölcsei",
+        "pizzaPropertyType": "topping",
+        "price": 640
+    },
+    {
+        "name": "Kagyló",
+        "pizzaPropertyType": "topping",
+        "price": 640
+    },
+    {
+        "name": "Garnélarák",
+        "pizzaPropertyType": "topping",
+        "price": 640
+    },
+    {
+        "name": "Tonhal",
+        "pizzaPropertyType": "topping",
+        "price": 640
+    },
+    {
+        "name": "Paradicsomszeletek",
+        "pizzaPropertyType": "topping",
+        "price": 200
+    },
+    {
+        "name": "Tükörtojás",
+        "pizzaPropertyType": "topping",
+        "price": 180
+    },
+    {
+        "name": "2 db Tükörtojás",
+        "pizzaPropertyType": "topping",
+        "price": 360
+    },
+    {
+        "name": "3 db Tükörtojás",
+        "pizzaPropertyType": "topping",
+        "price": 540
+    },
+    {
+        "name": "4 db Tükörtojás",
+        "pizzaPropertyType": "topping",
+        "price": 720
+    },
+    {
+        "name": "Juhtúró",
+        "pizzaPropertyType": "topping",
+        "price": 300
+    },
+    {
+        "name": "Márvány sajt",
+        "pizzaPropertyType": "topping",
+        "price": 300
+    },
+    {
+        "name": "Kolbász",
+        "pizzaPropertyType": "topping",
+        "price": 270
+    },
+    {
+        "name": "Füstölt tarja",
+        "pizzaPropertyType": "topping",
+        "price": 270
+    },
+    {
+        "name": "Bolognai ragu",
+        "pizzaPropertyType": "topping",
+        "price": 340
+    },
+    {
+        "name": "Milánói ragu",
+        "pizzaPropertyType": "topping",
+        "price": 340
+    },
+    {
+        "name": "Tárkonyos csirkeragu",
+        "pizzaPropertyType": "topping",
+        "price": 400
+    },
+    {
+        "name": "Főtt tojás",
+        "pizzaPropertyType": "topping",
+        "price": 180
+    },
+    {
+        "name": "2 db Főtt tojás",
+        "pizzaPropertyType": "topping",
+        "price": 360
+    },
+    {
+        "name": "3 db Főtt tojás",
+        "pizzaPropertyType": "topping",
+        "price": 540
+    },
+    {
+        "name": "4 db Főtt tojás",
+        "pizzaPropertyType": "topping",
+        "price": 720
+    }
+]

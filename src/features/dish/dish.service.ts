@@ -10,7 +10,9 @@ import { DishDto } from './model/dto/dish.dto';
 import { DishAccessoryDto } from './model/dto/dish_accessory.dto';
 import { DishAccessoryType } from './model/enum/dish_accessory_type';
 import { Allergen } from './model/schema/allergen.schema';
-import { PizzaPropertyDto } from './model/dto/pizza_property.dto';
+import { DishOptionsDto } from './model/dto/dish_options_dto';
+import { PizzaPropertiesDto } from './model/dto/pizza_properties_dto';
+import { PizzaPropertyType } from './model/enum/pizza_property_type';
 
 @Injectable()
 export class DishService {
@@ -55,16 +57,28 @@ export class DishService {
     );
   }
 
-  async getDishOptions(): Promise<DishAccessoryDto[]> {
-    const dishOptions = await this.menuItemModel
-      .find({
-          dishAccessoryType: {
-            $in: [DishAccessoryType.SIDE_DISH, DishAccessoryType.MEAT_OPTION] 
-          }
-      })
-      .select('name price dishAccessoryType')
+  async getDishOptions(): Promise<DishOptionsDto> {
+    const sideDishes = await this.menuItemModel
+      .find({ dishAccessoryType: DishAccessoryType.SIDE_DISH })
+      .select('name price')
       .lean();
-    return plainToInstance(DishAccessoryDto, dishOptions, { excludeExtraneousValues: true });
+
+    const meatOptions = await this.menuItemModel
+      .find({ dishAccessoryType: DishAccessoryType.MEAT_OPTION })
+      .select('name price')
+      .lean();
+
+    return plainToInstance(
+      DishOptionsDto,
+      {
+        sideDishes: sideDishes,
+        meatOptions: meatOptions,
+      },
+      {
+        excludeExtraneousValues: true,
+        exposeUnsetFields: false
+      }
+    );
   }
 
   async getSaladExtras(): Promise<DishAccessoryDto[]> {
@@ -72,14 +86,44 @@ export class DishService {
       .find({ dishAccessoryType: DishAccessoryType.SALAD_EXTRA })
       .select('name price dishAccessoryType')
       .lean();
-    return plainToInstance(DishAccessoryDto, saladExtras, { excludeExtraneousValues: true });
+
+    return plainToInstance(
+      DishAccessoryDto,
+      saladExtras,
+      {
+        excludeExtraneousValues: true,
+        exposeUnsetFields: false 
+      }
+    );
   }
 
-  async getPizzaProperties(): Promise<PizzaPropertyDto[]> {
-    const pizzaProperties = await this.menuItemModel
-      .find({ pizzaPropertyType: { $ne : null } })
-      .select('name price pizzaPropertyType')
+  async getPizzaProperties(): Promise<PizzaPropertiesDto> {
+    const sizes = await this.menuItemModel
+      .find({ pizzaPropertyType: PizzaPropertyType.SIZE })
+      .select('name price')
       .lean();
-    return plainToInstance(PizzaPropertyDto, pizzaProperties, { excludeExtraneousValues: true });
+
+    const sauces = await this.menuItemModel
+      .find({ pizzaPropertyType: PizzaPropertyType.SAUCE })
+      .select('name price')
+      .lean();
+
+    const toppings = await this.menuItemModel
+      .find({ pizzaPropertyType: PizzaPropertyType.TOPPING })
+      .select('name price')
+      .lean();
+
+    return plainToInstance(
+      PizzaPropertiesDto,
+      {
+        sizes: sizes,
+        sauces: sauces,
+        toppings: toppings,
+      },
+      {
+        excludeExtraneousValues: true,
+        exposeUnsetFields: false
+      }
+    );
   }
 }
